@@ -43,23 +43,13 @@ body {
     justify-content: space-between;
     margin: 0;
     padding-top: 12px;
-    border-top: 1px solid black;
-    color: white yellow;
+    border-top: 1px solid #e1e5e1;
+    color: #68736e;
 }
 
 .profile-info span {
     color: #202a27;
     font-weight: 700;
-}
-
-.profile-info .profile-number {
-    display: block;
-    margin: 10px 0 0;
-    padding: 0;
-    border: 0;
-    color: white yellow;
-    font-size: 12px;
-    text-align: right;
 }
 
 .buttons {
@@ -71,21 +61,21 @@ body {
 button {
     min-height: 44px;
     flex: 1;
-    border: 1px;
+    border: 1px solid #202a27;
     border-radius: 5px;
-    background: black;
-    color: white;
+    background: white;
+    color: #202a27;
     font: inherit;
     font-weight: 700;
     cursor: pointer;
 }
 
 button:last-child {
-    background: black;
+    background: #202a27;
     color: white;
 }
 
 button:focus-visible {
-    outline: 3px solid white;
+    outline: 3px solid #e86f53;
     outline-offset: 2px;
 }
