@@ -82,7 +82,7 @@ button {
 
 button:last-child {
     background: black;
-    color: black;
+    color: white;
 }
 
 button:focus-visible {
