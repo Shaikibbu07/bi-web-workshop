@@ -52,6 +52,16 @@ body {
     font-weight: 700;
 }
 
+.profile-info .profile-number {
+    display: block;
+    margin: 10px 0 0;
+    padding: 0;
+    border: 0;
+    color: #68736e;
+    font-size: 12px;
+    text-align: right;
+}
+
 .buttons {
     display: flex;
     gap: 10px;
