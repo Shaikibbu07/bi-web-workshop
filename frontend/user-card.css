@@ -4,13 +4,40 @@
 
 body {
     min-height: 100vh;
-    display: grid;
-    place-items: center;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
     margin: 0;
-    padding: 16px;
+    padding: 0 16px 16px;
     background: #f3f5f0;
     color: #202a27;
     font-family: Arial, sans-serif;
+}
+
+#navbar {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    width: calc(100% + 32px);
+    margin-bottom: 32px;
+    padding: 14px 16px;
+    border-bottom: 1px solid #e1e5e1;
+    background: white;
+}
+
+.nav-link {
+    padding: 9px 12px;
+    border-radius: 5px;
+    color: #202a27;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.nav-link:hover,
+.nav-link:focus-visible {
+    background: #edf2ee;
+    outline: none;
 }
 
 .profile-card {
