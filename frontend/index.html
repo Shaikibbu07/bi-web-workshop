@@ -4,41 +4,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#f3f5f0">
-    <title>People</title>
-    <link rel="stylesheet" href="index.css">
+    <title>User card</title>
+    <link rel="stylesheet" href="user-card.css">
+    <script src="index.js" defer></script>
 </head>
 
 <body>
-    <script src="index.js" defer></script>
-    </head>
-
-    <body>
-        <main class="profile-page">
-            <header class="page-heading">
-                <p class="eyebrow">People</p>
-                <h1>Meet the team</h1>
-            </header>
-            <section class="profile-card" aria-label="Selected profile">
-                <div class="profile-image-wrap">
-                    <img id="profile-image" class="profile-image" src="jane.png" alt="Illustrated portrait of Jane">
-                </div>
-                <div class="profile-content" aria-live="polite" aria-atomic="true">
-                    <p class="profile-label">Team member</p>
-                    <h2 id="profile-name">Jane</h2>
-                    <dl class="profile-fact">
-                        <div>
-                            <dt>Gender</dt>
-                            <dd id="profile-gender">Female</dd>
-                        </div>
-                    </dl>
-                </div>
-                <div class="profile-actions">
-                    <button id="toggle-user" class="button button-secondary" type="button">Toggle user</button>
-                    <button id="random-user" class="button button-primary" type="button">Random user</button>
-                </div>
-            </section>
-        </main>
-    </body>
+    <main class="profile-card">
+        <img id="profile-image" src="jane.png" alt="Illustrated portrait of Jane Smith">
+        <div class="profile-info" aria-live="polite">
+            <h1 id="profile-name">Jane Smith</h1>
+            <p>Gender: <span id="profile-gender">Female</span></p>
+        </div>
+        <div class="buttons">
+            <button id="toggle-user" type="button">Toggle user</button>
+            <button id="random-user" type="button">Random user</button>
+        </div>
+    </main>
+</body>
 
 </html>
