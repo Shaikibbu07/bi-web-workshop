@@ -3,29 +3,30 @@ const users = [
     { name: "John Doe", gender: "Male", image: "john.png" }
 ];
 
-const profileImage = document.querySelector("#profile-image");
-const profileName = document.querySelector("#profile-name");
-const profileGender = document.querySelector("#profile-gender");
-let currentUser = 0;
+var curid = 0;
 
-function showUser(index) {
-    const user = users[index];
-    currentUser = index;
-    profileImage.src = user.image;
-    profileImage.alt = `Illustrated portrait of ${user.name}`;
-    profileName.textContent = user.name;
-    profileGender.textContent = user.gender;
-
+function toggleUser() {
+    if (curid === 0) {
+        curid = 1;
+    } else {
+        curid = 0;
+    }
+    const userName = document.getElementById("profile-name");
+    userName.innerText = users[curid].name;
+    const userImage = document.getElementById("profile-image");
+    userImage.src = users[curid].image;
+    userImage.alt = "Illustrated portrait of " + users[curid].name;
+    const userGender = document.getElementById("profile-gender");
+    userGender.innerText = users[curid].gender;
 }
 
-document.querySelector("#toggle-user").addEventListener("click", () => {
-    showUser((currentUser + 1) % users.length);
-});
-
-document.querySelector("#random-user").addEventListener("click", () => {
-    let randomIndex = Math.floor(Math.random() * users.length);
-    if (randomIndex === currentUser) {
-        randomIndex = (randomIndex + 1) % users.length;
-    }
-    showUser(randomIndex);
-});
+function randomUser() {
+    curid = Math.floor(Math.random() * users.length);
+    const userName = document.getElementById("profile-name");
+    userName.innerText = users[curid].name;
+    const userImage = document.getElementById("profile-image");
+    userImage.src = users[curid].image;
+    userImage.alt = "Illustrated portrait of " + users[curid].name;
+    const userGender = document.getElementById("profile-gender");
+    userGender.innerText = users[curid].gender;
+}

@@ -75,6 +75,10 @@ button:last-child {
     color: white;
 }
 
+button:hover {
+    opacity: 0.85;
+}
+
 button:focus-visible {
     outline: 3px solid #e86f53;
     outline-offset: 2px;
