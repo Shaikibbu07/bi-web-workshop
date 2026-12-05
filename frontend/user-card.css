@@ -73,8 +73,8 @@ button {
     flex: 1;
     border: 1px;
     border-radius: 5px;
-    background: white;
-    color: black;
+    background: black;
+    color: white;
     font: inherit;
     font-weight: 700;
     cursor: pointer;
@@ -82,7 +82,7 @@ button {
 
 button:last-child {
     background: black;
-    color: white;
+    color: black;
 }
 
 button:focus-visible {
